@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Press to increase number</h1>
+    <div class="counter-container">
+        <div class="counter-display" id="counter">0</div>
+        <button id="decrease">Decrease</button>
+        <button id="increase">Increase</button>
+    </div>
+    <script>
+        const counterDisplay= document.getElementById("counter");
+        const decreaseCount= document.getElementById("decrease");
+        const increaseCount= document.getElementById("increase");
+
+        let counter = 0;
+
+        decreaseCount.addEventListener("click",()=>{
+            counter--;
+            counterDisplay.textContent = counter;
+        });
+        increaseCount.addEventListener("click",()=>{
+            counter++;
+            counterDisplay.textContent = counter;
+        });
+
+    </script>
+</body>
+</html>
